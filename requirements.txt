@@ -1,0 +1,16 @@
+# Face Attendance System — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# No cmake or dlib required — InsightFace uses ONNX models.
+# ONNX model (~300 MB) is auto-downloaded on first run.
+
+# ── Core (required) ──────────────────────────────────────────────────────────
+pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+insightface>=0.7.3
+onnxruntime>=1.17.0          # CPU inference (works everywhere)
+# onnxruntime-gpu>=1.17.0    # Uncomment instead for NVIDIA GPU acceleration
+
+# ── Firebase (optional — only needed for cloud sync) ─────────────────────────
+firebase-admin>=6.2.0
